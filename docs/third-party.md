@@ -8,6 +8,7 @@ references are listed below; supplemental texts are in [notices/](../notices/REA
 
 | Component | Version / license | Primary source |
 | --- | --- | --- |
+| certifi | 2026.11.20 / MPL-2.0 | https://github.com/certifi/python-certifi |
 | cryptography | 50.0.2 / Apache-2.0 OR BSD-3-Clause, bundled third-party notices also apply | https://cryptography.io/en/latest/license/ |
 | Kokoro inference code | 0.9.4 / Apache-2.0 | https://github.com/hexgrad/kokoro |
 | Kokoro-82M model and voices | Snapshot used locally: `f3ff3571791e39611d31c381e3a41a3af07b4987`, declared Apache-2.0 | https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md |
@@ -17,6 +18,10 @@ references are listed below; supplemental texts are in [notices/](../notices/REA
 | eSpeak NG native library and data | Reports 1.52.0 / GPL-3.0-or-later | https://github.com/espeak-ng/espeak-ng/tree/4870adfa25b1a32b4361592f1be8a40337c58d6c |
 | num2words | 0.5.14 / LGPL | https://github.com/savoirfairelinux/num2words |
 | spaCy English model | 3.8.0 / model MIT, with source notices | https://github.com/explosion/spacy-models |
+
+The certifi pin includes the trust-store correction described in
+[GHSA-6q48-6c7w-9gw2](https://github.com/certifi/python-certifi/security/advisories/GHSA-6q48-6c7w-9gw2).
+It replaces 2026.7.22; release binaries must be rebuilt to include the new bundle.
 
 ## Native eSpeak source
 
